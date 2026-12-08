@@ -53,7 +53,3 @@ The official character showcase and merchandise catalog website for **Cantafre**
 ## License
 
 Copyright © 2026 **Cantafre**. All Rights Reserved.
-
-```
-
-```
