@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantafre - Products</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/y-normalize.css">
+  <link rel="stylesheet" href="css/y-framework.css">
+  <link rel="stylesheet" href="css/y-colour.css">
+
+  <!-- CSS Cache Refresh -->
+  <link rel="stylesheet" href="css/y-custom.css?v=11">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+
+  <!-- Google Font: Noto Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <div class="y-top y-white" style="z-index: 1000; position: sticky; top: 0;">
+    <div class="y-auto y-padding y-large y-flex y-items-center y-justify-between">
+
+      <!-- Logo on Left -->
+      <a href="index.html" class="y-flex y-items-center">
+        <img src="picture/website/logo.png" alt="Cantafre Logo" class="nav-logo">
+      </a>
+
+      <!-- Desktop Links (Hidden on mobile screens <= 768px) -->
+      <div class="y-flex y-items-center y-gap-8 nav-desktop">
+        <a href="index.html" class="y-bar-item y-button y-hover-light-grey y-round">Home</a>
+        <a href="about.html" class="y-bar-item y-button y-hover-light-grey y-round">About</a>
+        <a href="products.html" class="y-bar-item y-button y-hover-light-grey y-text-black y-round">Products</a>
+      </div>
+
+      <!-- Hamburger / Close Button (Visible ONLY on mobile <= 768px) -->
+      <button id="mobileNavBtn" class="nav-mobile-btn y-btn y-black y-text-white y-round" onclick="toggleMobileNav()">
+        <span id="navIcon">☰</span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileNavMenu" class="mobile-menu-dropdown y-white">
+      <a href="index.html" class="mobile-nav-item">Home</a>
+      <a href="about.html" class="mobile-nav-item">About</a>
+      <a href="products.html" class="mobile-nav-item">Products</a>
+    </div>
+  </div>
+
+  <!-- ================= PAGE CONTENT WITH BUBBLE CANVAS ================= -->
+  <div class="y-container y-padding-64 animated-holographic-rainbow pure-css-bubbles">
+
+    <!-- 1. Dedicated Bubble Canvas Layer -->
+    <div class="bubble-bg-layer"></div>
+
+    <!-- 2. Foreground Content Layer -->
+    <div class="bubble-content">
+      <div class="y-auto y-padding-32">
+
+        <h1 class="y-center y-jumbo y-bold y-text-black" style="margin-bottom: 48px;">Products</h1>
+
+        <!-- ============================================================== -->
+        <!-- Products -->
+        <!-- ============================================================== -->
+        <div class="y-border-bottom y-border-dark-grey y-padding-32 y-margin-bottom" style="border-width: 2px !important;">
+
+          <div class="y-row-padding">
+
+            <!-- Product 1: Sticker Pack -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-card y-round" style="overflow: hidden; height: 100%;">
+                <div style="overflow: hidden;">
+                  <img src="picture/product/sticker.png" alt="Cantafre Sticker Pack V1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="y-container y-padding-16">
+                  <h3 class="y-bold y-large y-margin-top y-text-black">Sticker Pack V1</h3>
+                  <p class="y-medium y-text-dark-grey">
+                    Sticker pack for Whatsapp and Signal!
+                  </p>
+                  <a
+                    href="https://www.sigstick.com/pack/eDZRJsp6SbjOAQHzZoYY?ref=pack&sid=qqKFWYMMQb"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="y-medium y-text-dark-grey"
+                    style="text-decoration: underline;"
+                  >
+                    Link Here! 🔗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2: Keychains -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-card y-round" style="overflow: hidden; height: 100%;">
+                <div style="overflow: hidden;">
+                  <img src="picture/product/keychains.png" alt="Cantafre Keychains" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="y-container y-padding-16">
+                  <h3 class="y-bold y-large y-margin-top y-text-black">Keychains - $30</h3>
+                  <p class="y-medium y-text-dark-grey">
+                    Small charms with fun faces and colorful hair.<br>
+                    Easy to clip on bags or keys.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="y-row-padding">
+
+            <!-- Product 3: Acrylic Stands -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-card y-round" style="overflow: hidden; height: 100%;">
+                <div style="overflow: hidden;">
+                  <img src="picture/product/stands.png" alt="Cantafre Acrylic Stands" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="y-container y-padding-16">
+                  <h3 class="y-bold y-large y-margin-top y-text-black">Acrylic Stands - $30</h3>
+                  <p class="y-medium y-text-dark-grey">
+                    Cute desk stands with Cantafre and candy art.<br>
+                    Great for your desk or shelf.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4: Puppet V1 -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-card y-round" style="overflow: hidden; height: 100%;">
+                <div style="overflow: hidden;">
+                  <img src="picture/product/puppetv1.png" alt="Cantafre Puppet V1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="y-container y-padding-16">
+                  <h3 class="y-bold y-large y-margin-top y-text-black">Cantafre Puppet V1 - $150</h3>
+                  <p class="y-medium y-text-dark-grey">
+                    Soft plush doll with colorful hair and a knit outfit.<br>
+                    Cute to carry around.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="y-row-padding">
+
+            <!-- Product 5: Puppet V2 -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-card y-round" style="overflow: hidden; height: 100%;">
+                <div style="overflow: hidden;">
+                  <img src="picture/product/puppetv2.png" alt="Cantafre Puppet V2" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="y-container y-padding-16">
+                  <span class="y-small y-black y-text-white y-padding y-round">Upcoming</span>
+                  <h3 class="y-bold y-large y-margin-top y-text-black">Cantafre Puppet V2</h3>
+                  <p class="y-medium y-text-dark-grey">
+                    New twin-tail doll design with bright hair streaks.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div> <!-- END .bubble-content -->
+
+  </div> <!-- END .pure-css-bubbles -->
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <!-- Copyright Divider Bar -->
+    <div class="y-center y-border-light-grey y-padding-16 y-margin-top y-small y-text-grey">
+      Copyright © 2026 Cantafre. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+
+</html>

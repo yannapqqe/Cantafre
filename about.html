@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Cantafre</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/y-normalize.css">
+  <link rel="stylesheet" href="css/y-framework.css">
+  <link rel="stylesheet" href="css/y-colour.css">
+  <link rel="stylesheet" href="css/y-custom.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+
+  <!-- Google Font: Noto Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <div class="y-top y-white" style="z-index: 1000; position: sticky; top: 0;">
+    <div class="y-auto y-padding y-large y-flex y-items-center y-justify-between">
+
+      <!-- Logo -->
+      <a href="index.html" class="y-flex y-items-center">
+        <img src="picture/website/logo.png" alt="Cantafre Logo" class="nav-logo">
+      </a>
+
+      <!-- Desktop Links (Hidden on mobile <= 768px) -->
+      <div class="y-flex y-items-center y-gap-8 nav-desktop">
+        <a href="index.html" class="y-bar-item y-button y-hover-light-grey y-round">Home</a>
+        <a href="about.html" class="y-bar-item y-button y-hover-light-grey y-round">About</a>
+        <a href="products.html" class="y-bar-item y-button y-hover-light-grey y-text-black y-round">Products</a>
+      </div>
+
+      <!-- Mobile Hamburger Button (Visible ONLY on mobile <= 768px) -->
+      <button id="mobileNavBtn" class="nav-mobile-btn y-btn y-black y-text-white y-round" onclick="toggleMobileNav()">
+        <span id="navIcon">☰</span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileNavMenu" class="mobile-menu-dropdown y-white">
+      <a href="index.html" class="mobile-nav-item">Home</a>
+      <a href="about.html" class="mobile-nav-item">About</a>
+      <a href="products.html" class="mobile-nav-item">Products</a>
+    </div>
+  </div>
+
+  <!-- ==================== HERO HEADER ==================== -->
+  <header
+    id="home"
+    class="hero-overlay bgimg y-display-container y-flex y-items-center"
+    style="background-image: url('picture/website/hero.png') !important; background-size: cover !important; background-position: center !important;"
+  >
+    <div class="hero-bottom-left">
+      <h1 class="hero-title">About Cantafre</h1>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE CONTENT ==================== -->
+  <div class="y-container y-padding-64 animated-holographic-rainbow pure-css-bubbles">
+
+    <!-- Background Bubble Layer -->
+    <div class="bubble-bg-layer"></div>
+
+    <!-- Foreground Content Layer -->
+    <div class="bubble-content">
+      <div class="y-auto y-padding-32" style="max-width: 1000px; margin: 0 auto;">
+
+        <!-- Intro Card -->
+        <div class="y-white y-card-4 y-round-large y-margin-bottom" style="border-top: 6px solid #5f5f5f; padding: 28px;">
+          <div class="y-row-padding hero-flex-container" style="display: flex; flex-direction: column;">
+
+            <!-- Text -->
+            <div class="hero-col-text" style="width: 100%; margin-bottom: 24px;">
+              <span class="y-black y-text-white y-padding y-round y-small y-bold y-margin-bottom" style="display: inline-block;">About</span>
+              <h1 class="y-jumbo y-bold y-text-black" style="margin-top: 12px; margin-bottom: 16px;">CANTAFRE</h1>
+              <p class="y-large y-text-dark-grey y-bold" style="line-height: 1.8; margin-bottom: 16px;">
+                "Grey was her past. Rainbow is her journey."<br>
+                Break the fate, Own your Color.
+              </p>
+              <p class="y-text-dark-grey" style="line-height: 1.7; margin-bottom: 12px;">
+                Born into a prestigious noble family, Cantafre spent her early years bound by strict etiquette and unspoken expectations—a quiet girl trapped in a gilded, monochrome cage. After the passing of her beloved parents, with nothing left tethering her to the estate, she gathered the courage to leave her old life behind and set out alone into the world.
+              </p>
+              <p class="y-text-dark-grey" style="line-height: 1.7; margin-bottom: 0;">
+                People often mishear her name as "Can't fly," yet its true roots tell a different story: <strong>Canta</strong> (to sing one's true voice) and <strong>Fre</strong> (freedom). With every unforgettable encounter along her travels, she dyes a new vibrant streak into her grey hair, turning every shade into a badge of courage and self-discovery. Quiet by nature yet endlessly curious whenever something sparks her interest, she has a soft spot for sweet candies—simple reminders of pure joy.
+              </p>
+            </div>
+
+            <!-- Image -->
+            <div class="hero-col-img" style="width: 100%; display: flex; justify-content: center;">
+              <div class="y-card y-round-large" style="overflow: hidden; aspect-ratio: 16/10; width: 100%;">
+                <img src="picture/website/design.png" alt="Cantafre Character Design" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Character Profile / Quick Specs Card -->
+        <div class="y-white y-card-4 y-round-large y-margin-bottom" style="border-top: 6px solid #ff7d6b; padding: 28px;">
+          <div style="margin-bottom: 20px;">
+            <span class="y-black y-text-white y-padding y-round y-small y-bold y-margin-bottom" style="display: inline-block;">Character Profile</span>
+            <h2 class="y-xxlarge y-bold y-text-black" style="margin-top: 10px; margin-bottom: 4px;">Quick Specs</h2>
+            <p class="y-text-grey" style="margin: 0;">A forgotten noble girl. Endless bold challenges. A story written in every shade of freedom.</p>
+          </div>
+
+          <!-- Specs Grid -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 20px;">
+
+            <!-- Name & Pronunciation -->
+            <div style="background-color: #fafafa; padding: 16px; border-radius: 12px; border-left: 4px solid #4d4d4d;">
+              <div class="y-small y-bold y-text-grey" style="text-transform: uppercase; letter-spacing: 0.5px;">Name &amp; Pronunciation</div>
+              <div class="y-large y-bold y-text-black" style="margin: 4px 0;">CANTAFRE</div>
+              <div class="y-small y-text-dark-grey">Pronounced <em>"Can-tah-free"</em> — often misheard as <em>"Can't fly."</em></div>
+            </div>
+
+            <!-- Background -->
+            <div style="background-color: #fafafa; padding: 16px; border-radius: 12px; border-left: 4px solid #bababa;">
+              <div class="y-small y-bold y-text-grey" style="text-transform: uppercase; letter-spacing: 0.5px;">Background</div>
+              <div class="y-large y-bold y-text-black" style="margin: 4px 0;">Former Noblewoman</div>
+              <div class="y-small y-text-dark-grey">Left behind strict estate etiquette to travel the world alone.</div>
+            </div>
+
+            <!-- Personality -->
+            <div style="background-color: #fafafa; padding: 16px; border-radius: 12px; border-left: 4px solid #ff7d6b;">
+              <div class="y-small y-bold y-text-grey" style="text-transform: uppercase; letter-spacing: 0.5px;">Personality</div>
+              <div class="y-large y-bold y-text-black" style="margin: 4px 0;">Quiet &amp; Curious</div>
+              <div class="y-small y-text-dark-grey">Calm by nature, yet lively and endlessly curious whenever something sparks her interest.</div>
+            </div>
+
+            <!-- Favorite Treat -->
+            <div style="background-color: #fafafa; padding: 16px; border-radius: 12px; border-left: 4px solid #4c4c4c;">
+              <div class="y-small y-bold y-text-grey" style="text-transform: uppercase; letter-spacing: 0.5px;">Favorite Treat</div>
+              <div class="y-large y-bold y-text-black" style="margin: 4px 0;">Sweet Candies</div>
+              <div class="y-small y-text-dark-grey">Loves anything sweet—simple little reminders of pure joy.</div>
+            </div>
+
+          </div>
+
+          <!-- Name Etymology & Hair Motif -->
+          <div style="background-color: #f9f9f9; border: 1px solid #eeeeee; border-radius: 12px; padding: 18px;">
+            <div class="y-bold y-text-black" style="margin-bottom: 10px;">
+              <i class="fa-solid fa-palette" style="color: #ff7d6b; margin-right: 6px;"></i> Name Etymology &amp; Hair Motif
+            </div>
+            <ul style="margin: 0; padding-left: 20px; line-height: 1.7; color: #4d4d4d;">
+              <li style="margin-bottom: 6px;">
+                <strong>Canta</strong> (Italian / Spanish, from <em>Cantar</em>): Beyond "to sing," it symbolizes finding one's true voice, self-expression, and self-discovery.
+              </li>
+              <li style="margin-bottom: 6px;">
+                <strong>Fre</strong> (German / Nordic / English root, from <em>Frei / Free / Fred</em>): Represents freedom and soaring without invisible chains.
+              </li>
+              <li>
+                <strong>Grey-to-Rainbow Hair:</strong> Every vibrant streak dyed into her natural grey hair records a meaningful encounter along her journey—a badge of courage to break free and own her color.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Story Card -->
+        <div class="y-white y-card-4 y-round-large y-margin-bottom" style="border-top: 6px solid #5f5f5f; padding: 28px;">
+          <div class="y-row-padding hero-flex-container" style="display: flex; flex-direction: column;">
+
+            <!-- Text -->
+            <div class="hero-col-text" style="width: 100%; margin-bottom: 24px;">
+              <span class="y-black y-text-white y-padding y-round y-small y-bold y-margin-bottom" style="display: inline-block;">The Story</span>
+              <h1 class="y-jumbo y-bold y-text-black" style="margin-top: 12px; margin-bottom: 20px;">The First Streak of Color</h1>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                As the breeze swept through the unfamiliar harbor town, Cantafre sat quietly on the stone steps, unwrapping a fruit hard candy.
+              </p>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                The sweetness melted across her tongue, coaxing a faint upward curve at the corners of her mouth and a playful little stick of her tongue. Back in that cold, noble estate, such an "unladylike" gesture would never have been tolerated. Back then, her life had been just like her natural hair—uniform, restrained, and strictly error-free grey.
+              </p>
+
+              <blockquote style="margin: 18px 0; padding: 12px 18px; border-left: 4px solid #ff7d6b; background-color: #fafafa; border-radius: 0 8px 8px 0; font-style: italic; color: #4d4d4d; line-height: 1.7;">
+                "Miss, your name sounds a bit like... 'Can't fly,' doesn't it?"
+              </blockquote>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                A few hours earlier, the young barber trimming her hair had asked with genuine curiosity. She had simply smiled quietly without explaining. She knew that in the eyes of anyone who still recognized her family name, a fallen noblewoman who abandoned her house's prestige—refusing even a carriage—truly looked like a bird with broken wings.
+              </p>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                Yet only she knew how much courage it took to push open that heavy iron gate after her parents passed away and the last trace of warmth faded from the estate. <strong>Canta</strong> meant finding her own voice, and <strong>Fre</strong> meant freedom—it wasn't about being unable to fly, but spreading her wings for the very first time.
+              </p>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                Just moments ago, around the corner of the marketplace, she had stumbled upon a wandering street performer's fire dance. Sparks burst against the night sky as the crowd erupted into deafening cheers. In that instant, her heart pounded as if it might leap from her chest; she squeezed her way to the very front row, eyes wide like a child's as she eagerly asked the performer the secret behind the color-changing flames. That uninhibited rush of pure excitement for something new was a feeling she had never experienced before in her life.
+              </p>
+
+              <p class="y-text-dark-grey y-bold" style="line-height: 1.8; margin-bottom: 14px;">
+                And so, she stepped into the tiny hair salon on the street corner.
+              </p>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 14px;">
+                Now, the sea breeze lifted her loosely tied buns, revealing a vibrant, almost defiant streak of bright orange and neon green woven through her once-monotone grey hair.
+              </p>
+
+              <p class="y-text-dark-grey" style="line-height: 1.8; margin-bottom: 0;">
+                Cantafre looked up toward the endless coastline in the distance and popped another candy into her mouth. The world was vast—and her palette had only just begun.
+              </p>
+            </div>
+
+            <!-- Image -->
+            <div class="hero-col-img" style="width: 100%; display: flex; justify-content: center;">
+              <div class="y-card y-round-large" style="overflow: hidden; aspect-ratio: 16/10; width: 100%;">
+                <img src="picture/website/org.png" alt="The First Streak of Color" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Gallery Section -->
+        <div class="y-margin-bottom" style="margin-top: 56px;">
+          <h2 class="y-center y-xxlarge y-bold y-text-black" style="margin-bottom: 36px;">Gallery</h2>
+
+          <div class="y-row-padding">
+            <!-- Logo 1 -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-round-large y-card-2" style="overflow: hidden; height: 100%; display: flex; flex-direction: column;">
+                <div style="aspect-ratio: 4/3; overflow: hidden; padding: 16px; display: flex; align-items: center; justify-content: center;">
+                  <img src="picture/website/logo.png" alt="Cantafre Primary Logo" style="width: 100%; height: 100%; object-fit: contain;">
+                </div>
+                <div class="y-padding y-center" style="border-top: 1px solid #eeeeee; background-color: #fafafa;">
+                  <div class="y-bold y-text-black">Official Logo — Light Edition</div>
+                  <div class="y-small y-text-grey">Primary emblem with signature candy ribbon motif</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Logo 2 -->
+            <div class="y-half y-margin-bottom">
+              <div class="y-white y-round-large y-card-2" style="overflow: hidden; height: 100%; display: flex; flex-direction: column;">
+                <div style="aspect-ratio: 4/3; overflow: hidden; padding: 16px; display: flex; align-items: center; justify-content: center;">
+                  <img src="picture/website/logodark.png" alt="Cantafre Dark Logo" style="width: 100%; height: 100%; object-fit: contain;">
+                </div>
+                <div class="y-padding y-center" style="border-top: 1px solid #eeeeee; background-color: #fafafa;">
+                  <div class="y-bold y-text-black">Official Logo — Dark Edition</div>
+                  <div class="y-small y-text-grey">Monochrome / high-contrast variant</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Poster -->
+          <div class="y-white y-card-2 y-round-large y-margin-bottom" style="overflow: hidden; width: 100%; max-width: 900px; margin-left: auto; margin-right: auto;">
+            <div style="aspect-ratio: 2480 / 3508; width: 100%;">
+              <img src="picture/website/poster.png" alt="Cantafre Key Visual Poster" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+            </div>
+            <div class="y-padding y-center" style="border-top: 1px solid #eeeeee; background-color: #fafafa;">
+              <div class="y-bold y-text-black">Key Visual Poster</div>
+              <div class="y-small y-text-grey">"Break the fate, Own your Color." — Official promotional artwork</div>
+            </div>
+          </div>
+
+          <!-- Sticker -->
+          <div class="y-white y-card-2 y-round-large y-margin-bottom" style="overflow: hidden; width: 100%; max-width: 900px; margin-left: auto; margin-right: auto;">
+            <div style="aspect-ratio: 1179 / 854; width: 100%;">
+              <img src="picture/website/sticker.png" alt="Cantafre Character Sticker Set" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+            </div>
+            <div class="y-padding y-center" style="border-top: 1px solid #eeeeee; background-color: #fafafa;">
+              <div class="y-bold y-text-black">Character Sticker Sheet</div>
+              <div class="y-small y-text-grey">Expressive daily reactions &amp; chibi illustrations</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Button to Products -->
+        <div class="y-center" style="margin-top: 36px; margin-bottom: 16px;">
+          <a href="products.html" class="intro-cta-btn">
+            Explore Cantafre Products <i class="fa-solid fa-arrow-right-long icon-arrow"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="y-center y-border-light-grey y-padding-16 y-margin-top y-small y-text-grey">
+      Copyright © 2026 Cantafre. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
